@@ -1,0 +1,6 @@
+# Ignore compiled binaries and build files
+.DS_Store
+2_circle_game
+*.o
+*.out
+*.exe
